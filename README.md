@@ -1,6 +1,6 @@
 # Mistubishi HVAC Control
 
-Utilizes [MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome) to run
+Utilizes [MitsubishiCN105ESPHome](https://github.com/echavet/MitsubishiCN105ESPHome) to manage my Mitsubishi Mini-Split system.
 
 ## Architecture
 
