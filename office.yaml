@@ -1,0 +1,5 @@
+substitutions:
+  name: office-heatpump
+  friendly_name: Office Heat Pump
+
+<<: !include main.yaml
